@@ -1,0 +1,10 @@
+--- Tokens (42) ---
+<COMENT>
+<NUM_INT> <NUM_DEC> <ID, 0> <ID, 1> <TEXTO>
+<INT> <FLOAT> <CHAR> <BOOLEAN> <VOID> <IF> <ELSE> <FOR> <WHILE> <SCANF> <PRINTLN> <MAIN> <RETURN>
+<=> <+> <-> <*> </> <%> <&&> <||> <!> <COMP, >> <COMP, >=> <COMP, <> <COMP, <=> <COMP, !=> <COMP, ==> <(> <)> <[> <]> <{> <}> <,> <;>
+--- Tabla de simbolos (2) ---
+0 variable
+1 _x9
+--- Errores lexicos (0) ---
+ANALISIS LEXICO CORRECTO: no se encontraron errores lexicos.

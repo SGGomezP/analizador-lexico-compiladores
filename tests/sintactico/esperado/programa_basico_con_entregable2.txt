@@ -1,0 +1,37 @@
+--- Errores lexicos previos: 0 ---
+--- Arbol sintactico (32 nodos) ---
+Programa
+`-- Funcion
+    |-- Tipo: void
+    |-- Nombre: main
+    |-- Parametros
+    `-- Bloque
+        |-- Declaracion
+        |   |-- Tipo: int
+        |   `-- Variable
+        |       |-- ID: edad  <ID, 0>
+        |       `-- Inicializacion
+        |           `-- NUM_INT: 20
+        |-- Declaracion
+        |   |-- Tipo: float
+        |   `-- Variable
+        |       |-- ID: promedio  <ID, 1>
+        |       `-- Inicializacion
+        |           `-- NUM_DEC: 15.5
+        |-- Println
+        |   `-- Valores
+        |       `-- TEXTO: "Hola mundo"
+        |-- If
+        |   |-- Condicion
+        |   |   `-- Op: >=
+        |   |       |-- ID: edad  <ID, 0>
+        |   |       `-- NUM_INT: 18
+        |   `-- Entonces
+        |       `-- Bloque
+        |           `-- Println
+        |               `-- Valores
+        |                   `-- TEXTO: "Mayor de edad"
+        `-- Return
+--- Errores sintacticos (0) ---
+--- Avisos (0) ---
+ANALISIS SINTACTICO CORRECTO: el programa cumple la gramatica de LP.

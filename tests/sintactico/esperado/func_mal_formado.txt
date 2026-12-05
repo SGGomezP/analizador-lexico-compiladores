@@ -1,0 +1,25 @@
+--- Errores lexicos previos: 0 ---
+--- Arbol sintactico (16 nodos) ---
+Programa
+`-- Funcion
+    |-- Tipo: void
+    |-- Nombre: main
+    |-- Parametros
+    `-- Bloque
+        |-- Declaracion
+        |   |-- Tipo: int
+        |   `-- Variable
+        |       `-- ID: r  <ID, 0>
+        `-- LlamadaSentencia
+            `-- Llamada: func
+                |-- ID: calcular  <ID, 2>
+                `-- Argumentos
+                    |-- NUM_INT: 1
+                    `-- NUM_INT: 2
+--- Errores sintacticos (4) ---
+Linea 3, Columna 22: Se esperaba '(' despues de 'func calcular' para abrir los argumentos de la llamada, pero se encontro ';'
+Linea 4, Columna 24: Se esperaba ')' para cerrar los argumentos de la llamada, pero se encontro ';'
+Linea 5, Columna 23: Se esperaba ';' al final de la llamada (se encontro el identificador 'r')
+Linea 6, Columna 13: Se esperaba ';' al final de la asignacion (se encontro el numero '3')
+--- Avisos (0) ---
+ANALISIS SINTACTICO INCORRECTO: se encontraron 4 errores sintacticos.

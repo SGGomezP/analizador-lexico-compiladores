@@ -1,0 +1,85 @@
+--- Errores lexicos previos: 0 ---
+--- Arbol sintactico (80 nodos) ---
+Programa
+`-- Funcion
+    |-- Tipo: void
+    |-- Nombre: main
+    |-- Parametros
+    `-- Bloque
+        |-- Declaracion
+        |   |-- Tipo: int
+        |   `-- Variable
+        |       `-- ID: i  <ID, 0>
+        |-- Declaracion
+        |   |-- Tipo: int
+        |   `-- Variable
+        |       |-- ID: n  <ID, 1>
+        |       `-- Inicializacion
+        |           `-- NUM_INT: 3
+        |-- Scanf
+        |   `-- Destinos
+        |       `-- ID: n  <ID, 1>
+        |-- For
+        |   |-- Inicializacion
+        |   |   `-- Asignacion
+        |   |       |-- ID: i  <ID, 0>
+        |   |       `-- NUM_INT: 0
+        |   |-- Condicion
+        |   |   `-- Op: <
+        |   |       |-- ID: i  <ID, 0>
+        |   |       `-- ID: n  <ID, 1>
+        |   |-- Actualizacion
+        |   |   `-- Asignacion
+        |   |       |-- ID: i  <ID, 0>
+        |   |       `-- Op: +
+        |   |           |-- ID: i  <ID, 0>
+        |   |           `-- NUM_INT: 1
+        |   `-- Cuerpo
+        |       `-- Bloque
+        |           `-- Println
+        |               `-- Valores
+        |                   `-- ID: i  <ID, 0>
+        |-- While
+        |   |-- Condicion
+        |   |   `-- Op: >
+        |   |       |-- ID: n  <ID, 1>
+        |   |       `-- NUM_INT: 0
+        |   `-- Cuerpo
+        |       `-- Bloque
+        |           `-- Asignacion
+        |               |-- ID: n  <ID, 1>
+        |               `-- Op: -
+        |                   |-- ID: n  <ID, 1>
+        |                   `-- NUM_INT: 1
+        |-- If
+        |   |-- Condicion
+        |   |   `-- Op: ==
+        |   |       |-- ID: n  <ID, 1>
+        |   |       `-- NUM_INT: 0
+        |   |-- Entonces
+        |   |   `-- Bloque
+        |   |       `-- Println
+        |   |           `-- Valores
+        |   |               `-- TEXTO: "cero"
+        |   `-- Sino
+        |       `-- If
+        |           |-- Condicion
+        |           |   `-- Op: >
+        |           |       |-- ID: n  <ID, 1>
+        |           |       `-- NUM_INT: 0
+        |           |-- Entonces
+        |           |   `-- Bloque
+        |           |       `-- Asignacion
+        |           |           |-- ID: n  <ID, 1>
+        |           |           `-- NUM_INT: 1
+        |           `-- Sino
+        |               `-- Bloque
+        |                   `-- Asignacion
+        |                       |-- ID: n  <ID, 1>
+        |                       `-- NUM_INT: 2
+        `-- Asignacion
+            |-- ID: n  <ID, 1>
+            `-- NUM_INT: 7
+--- Errores sintacticos (0) ---
+--- Avisos (0) ---
+ANALISIS SINTACTICO CORRECTO: el programa cumple la gramatica de LP.

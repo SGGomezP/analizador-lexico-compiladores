@@ -1,0 +1,87 @@
+--- Errores lexicos previos: 0 ---
+--- Arbol sintactico (82 nodos) ---
+Programa
+|-- Funcion
+|   |-- Tipo: int
+|   |-- ID: calcular  <ID, 0>
+|   |-- Parametros
+|   |   |-- Parametro
+|   |   |   |-- Tipo: int
+|   |   |   `-- ID: a  <ID, 1>
+|   |   `-- Parametro
+|   |       |-- Tipo: int
+|   |       `-- ID: b  <ID, 2>
+|   `-- Bloque
+|       |-- Declaracion
+|       |   |-- Tipo: int
+|       |   `-- Variable
+|       |       `-- ID: resultado  <ID, 3>
+|       |-- Asignacion
+|       |   |-- ID: resultado  <ID, 3>
+|       |   `-- Op: +
+|       |       |-- ID: a  <ID, 1>
+|       |       `-- Op: *
+|       |           |-- ID: b  <ID, 2>
+|       |           `-- NUM_INT: 2
+|       `-- Return
+|           `-- ID: resultado  <ID, 3>
+`-- Funcion
+    |-- Tipo: void
+    |-- Nombre: main
+    |-- Parametros
+    `-- Bloque
+        |-- Declaracion
+        |   |-- Tipo: int
+        |   `-- Variable
+        |       `-- ID: x  <ID, 4>
+        |-- Declaracion
+        |   |-- Tipo: int
+        |   `-- Variable
+        |       `-- ID: y  <ID, 5>
+        |-- Declaracion
+        |   |-- Tipo: int
+        |   `-- Variable
+        |       `-- ID: resultado  <ID, 3>
+        |-- Scanf
+        |   `-- Destinos
+        |       |-- ID: x  <ID, 4>
+        |       `-- ID: y  <ID, 5>
+        |-- Asignacion
+        |   |-- ID: resultado  <ID, 3>
+        |   `-- Llamada: func
+        |       |-- ID: calcular  <ID, 0>
+        |       `-- Argumentos
+        |           |-- ID: x  <ID, 4>
+        |           `-- ID: y  <ID, 5>
+        |-- If
+        |   |-- Condicion
+        |   |   `-- Op: >=
+        |   |       |-- ID: resultado  <ID, 3>
+        |   |       `-- NUM_INT: 20
+        |   |-- Entonces
+        |   |   `-- Bloque
+        |   |       `-- Println
+        |   |           `-- Valores
+        |   |               `-- TEXTO: "Resultado mayor igual que 20"
+        |   `-- Sino
+        |       `-- Bloque
+        |           `-- Println
+        |               `-- Valores
+        |                   `-- TEXTO: "Resultado menor a 20"
+        |-- While
+        |   |-- Condicion
+        |   |   `-- Op: >
+        |   |       |-- ID: x  <ID, 4>
+        |   |       `-- NUM_INT: 0
+        |   `-- Cuerpo
+        |       `-- Bloque
+        |           `-- Asignacion
+        |               |-- ID: x  <ID, 4>
+        |               `-- Op: -
+        |                   |-- ID: x  <ID, 4>
+        |                   `-- NUM_INT: 1
+        `-- Return
+            `-- ID: resultado  <ID, 3>
+--- Errores sintacticos (0) ---
+--- Avisos (0) ---
+ANALISIS SINTACTICO CORRECTO: el programa cumple la gramatica de LP.

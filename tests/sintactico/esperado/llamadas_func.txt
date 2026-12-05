@@ -1,0 +1,89 @@
+--- Errores lexicos previos: 0 ---
+--- Arbol sintactico (84 nodos) ---
+Programa
+|-- Funcion
+|   |-- Tipo: int
+|   |-- ID: suma  <ID, 0>
+|   |-- Parametros
+|   |   |-- Parametro
+|   |   |   |-- Tipo: int
+|   |   |   `-- ID: a  <ID, 1>
+|   |   `-- Parametro
+|   |       |-- Tipo: int
+|   |       `-- ID: b  <ID, 2>
+|   `-- Bloque
+|       `-- Return
+|           `-- Op: +
+|               |-- ID: a  <ID, 1>
+|               `-- ID: b  <ID, 2>
+|-- Funcion
+|   |-- Tipo: void
+|   |-- ID: saludar  <ID, 3>
+|   |-- Parametros
+|   `-- Bloque
+|       `-- Println
+|           `-- Valores
+|               `-- TEXTO: "hola"
+`-- Funcion
+    |-- Tipo: void
+    |-- Nombre: main
+    |-- Parametros
+    `-- Bloque
+        |-- Declaracion
+        |   |-- Tipo: int
+        |   `-- Variable
+        |       `-- ID: func  <ID, 4>
+        |-- Declaracion
+        |   |-- Tipo: int
+        |   |-- Variable
+        |   |   `-- ID: r  <ID, 5>
+        |   `-- Variable
+        |       |-- ID: k  <ID, 6>
+        |       `-- Inicializacion
+        |           `-- NUM_INT: 3
+        |-- Asignacion
+        |   |-- ID: func  <ID, 4>
+        |   `-- NUM_INT: 4
+        |-- Asignacion
+        |   |-- ID: r  <ID, 5>
+        |   `-- Llamada: func
+        |       |-- ID: suma  <ID, 0>
+        |       `-- Argumentos
+        |           |-- ID: func  <ID, 4>
+        |           `-- ID: k  <ID, 6>
+        |-- LlamadaSentencia
+        |   `-- Llamada: func
+        |       |-- ID: saludar  <ID, 3>
+        |       `-- Argumentos
+        |-- LlamadaSentencia
+        |   `-- Llamada
+        |       |-- ID: saludar  <ID, 3>
+        |       `-- Argumentos
+        |-- Asignacion
+        |   |-- ID: r  <ID, 5>
+        |   `-- Op: +
+        |       |-- Op: *
+        |       |   |-- Llamada
+        |       |   |   |-- ID: suma  <ID, 0>
+        |       |   |   `-- Argumentos
+        |       |   |       |-- NUM_INT: 1
+        |       |   |       `-- NUM_INT: 2
+        |       |   `-- OpUnario: -
+        |       |       `-- NUM_INT: 3
+        |       `-- Llamada: func
+        |           |-- ID: suma  <ID, 0>
+        |           `-- Argumentos
+        |               |-- ID: r  <ID, 5>
+        |               `-- NUM_INT: 1
+        |-- Println
+        |   `-- Valores
+        |       |-- TEXTO: "r = "
+        |       `-- Llamada: func
+        |           |-- ID: suma  <ID, 0>
+        |           `-- Argumentos
+        |               |-- ID: r  <ID, 5>
+        |               `-- ID: k  <ID, 6>
+        `-- Return
+--- Errores sintacticos (0) ---
+--- Avisos (0) ---
+ANALISIS SINTACTICO CORRECTO: el programa cumple la gramatica de LP.
