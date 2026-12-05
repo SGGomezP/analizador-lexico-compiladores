@@ -1,9 +1,0 @@
-N   Linea   Columna  Lexema            Descripcion
--------------------------------------------------------------------------------
-1   2       19       @                 caracter no reconocido
-2   3       18       15.               numero decimal invalido (falta la parte decimal despues del punto)
-3   4       20       &                 operador incompleto (se esperaba '&&')
-4   5       17       "Mayor de edad);  texto sin cerrar (falta la comilla de cierre)
-5   8       11       ñ                caracter no reconocido
-
-ANALISIS LEXICO INCORRECTO: se encontraron 5 errores lexicos.
